@@ -1,0 +1,9 @@
+[package]
+name = "ksort"
+version = "0.1.0"
+edition = "2021"
+authors = ["Mateusz H."]
+description = "Sort key=value lines with natural numeric key ordering."
+license = "MIT"
+
+[dependencies]
